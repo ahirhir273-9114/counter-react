@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Count {
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background-color: rgb(121, 121, 35); */
+    background-image: url("https://i.pinimg.com/736x/38/cb/18/38cb18f5b10c48070af1d4b04be849b9.jpg");
+    background-repeat: no-repeat;
+    background-size: 90% 90%;
+    background-position: center;
+}
+
+.Count .all {
+    height: 70%;
+    width: 50%;
+    /* border: 2px solid black; */
+    /* background-color: rgba(222, 222, 93, 0.591); */
+    background-image: url("https://i.pinimg.com/1200x/81/7c/ea/817cea81cbbf37def30c2e4c67019bae.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: rgb(66, 66, 66);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 10%;
+    font-family: "Neonderthaw", cursive;
+    font-weight: 400;
+    font-style: normal;
+    /* border: 4px solid green; */
+}
+
+.Count .all .in {
+    height: 15%;
+    width: 60%;
+    /* border: 2px solid rgb(0, 36, 128); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    border-radius: 10%;
+}
+
+.Count .all .but {
+    height: 20%;
+    width: 85%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Count .all .but button {
+    height: 7vh;
+    width: 25%;
+    font-size: 20px;
+    border-radius: 20px;
+    /* background-color: white; */
+    background-image: url("https://i.pinimg.com/736x/27/a9/7c/27a97ce997c3eea75fe12804b84bd578.jpg");
+    color: white;
+    cursor: pointer;
+    border: 2px solid rgba(249, 248, 248, 0.475);
+}
